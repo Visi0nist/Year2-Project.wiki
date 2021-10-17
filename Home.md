@@ -8,7 +8,7 @@ Project planning for developers
 
 sign up for the beta
 
-not quite a Gannt chart, but nearly
+not quite a Gantt chart, but nearly
 
 Visualize large projects as spreadsheets or boards,
 
